@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: daliuren
+    name: sensen-liuren
     env: python
     plan: free
     buildCommand: ""
