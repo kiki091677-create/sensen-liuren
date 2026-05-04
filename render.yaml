@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: daliuren
+    env: python
+    plan: free
+    buildCommand: ""
+    startCommand: python web_simple.py
+    envVars:
+      - key: PORT
+        value: 10000

@@ -1,0 +1,2 @@
+# Zero dependencies — web_simple.py uses Python stdlib only.
+# This file exists for Render to detect it's a Python project.

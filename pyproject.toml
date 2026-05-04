@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "daliuren"
+version = "0.1.0"
+description = "大六壬 (Da Liu Ren) divination calculation tool"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+daliuren = "daliuren.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["daliuren*"]
